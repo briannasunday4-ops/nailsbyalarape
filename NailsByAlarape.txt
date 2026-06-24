@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAILS BY ALARAPE</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo-area">
+        <img src="images/logo.png" alt="NAILS BY ALARAPE">
+        <h1>NAILS BY ALARAPE</h1>
+    </div>
+
+    <button id="theme-toggle">🌙</button>
+</header>
+
+<section class="hero">
+    <h2>Luxury Nail Art & Beauty Studio</h2>
+
+    <p>
+        Nails • Cluster Lash • Pedicure & Manicure • Semi Permanent Tattoo
+    </p>
+
+    <a href="https://wa.me/2349075248420" class="btn">
+        Book Appointment
+    </a>
+</section>
+
+<section class="slider-section">
+
+    <h2>Our Work</h2>
+
+    <div class="slider">
+
+        <img class="slide active" src="images/work1.jpg">
+        <img class="slide" src="images/work2.jpg">
+        <img class="slide" src="images/work3.jpg">
+        <img class="slide" src="images/work4.jpg">
+        <img class="slide" src="images/work5.jpg">
+
+    </div>
+
+</section>
+
+<section class="services">
+
+    <h2>Services</h2>
+
+    <div class="card">Nail Art</div>
+    <div class="card">Cluster Lash</div>
+    <div class="card">Pedicure & Manicure</div>
+    <div class="card">Semi Permanent Tattoo</div>
+
+</section>
+
+<section class="reviews">
+
+    <h2>Customer Reviews</h2>
+
+    <div class="review">
+        ⭐⭐⭐⭐⭐
+        <p>
+        "The best nail technician I've used in Lagos.
+        Very neat and professional."
+        </p>
+        <strong>— Amaka O., Lagos</strong>
+    </div>
+
+    <div class="review">
+        ⭐⭐⭐⭐⭐
+        <p>
+        "My nails lasted weeks and looked exactly
+        how I wanted."
+        </p>
+        <strong>— Chioma E., Surulere</strong>
+    </div>
+
+    <div class="review">
+        ⭐⭐⭐⭐⭐
+        <p>
+        "Excellent customer service and amazing
+        finishing."
+        </p>
+        <strong>— Tosin A., Ikeja</strong>
+    </div>
+
+</section>
+
+<section class="contact">
+
+    <h2>Contact Us</h2>
+
+    <p>📍 8 Adeyemi Street, Oshodi</p>
+    <p>📧 Robertalarape4@gmail.com</p>
+    <p>🕒 Tuesday - Sunday | 9AM - 8PM</p>
+
+</section>
+
+<footer>
+    <p>© 2026 NAILS BY ALARAPE</p>
+</footer>
+
+<a href="https://wa.me/2349075248420" class="whatsapp">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+<a href="tel:09135939243" class="call">
+    <i class="fas fa-phone"></i>
+</a>
+
+<script src="script.js"></script>
+
+</body>
+</html>
